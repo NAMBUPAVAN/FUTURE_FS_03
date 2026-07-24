@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products | FreshMart</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+<i class="fa-solid fa-cart-shopping"></i>
+FreshMart
+</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html" class="active">Products</a>
+<a href="cart.html">Cart</a>
+<a href="contact.html">Contact</a>
+<a href="login.html">Login</a>
+</nav>
+
+</header>
+
+<section class="page-title">
+<h1>Our Products</h1>
+<p>Fresh groceries at affordable prices.</p>
+</section>
+
+<section class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="Search Products..."
+onkeyup="searchProduct()">
+
+</section>
+
+<section class="product-grid" id="productGrid">
+
+<div class="product-card">
+
+<img src="images/apple.jpg">
+
+<h3>Fresh Apples</h3>
+
+<p>₹120 / Kg</p>
+
+<button onclick="addToCart('Fresh Apples',120)">
+Add To Cart
+</button>
+
+</div>
+
+<div class="product-card">
+
+<img src="images/banana.png">
+
+<h3>Bananas</h3>
+
+<p>₹60 / Dozen</p>
+
+<button onclick="addToCart('Bananas',60)">
+Add To Cart
+</button>
+
+</div>
+
+<div class="product-card">
+
+<img src="images/milk.png">
+
+<h3>Milk</h3>
+
+<p>₹60</p>
+
+<button onclick="addToCart('Milk',60)">
+Add To Cart
+</button>
+
+</div>
+
+<div class="product-card">
+
+<img src="images/rice.png">
+
+<h3>Premium Rice</h3>
+
+<p>₹450</p>
+
+<button onclick="addToCart('Rice',450)">
+Add To Cart
+</button>
+
+</div>
+ 
+<!-- Tomatoes -->
+<div class="product-card">
+    <img src="images/tomato.png" alt="Tomatoes">
+    <h3>Fresh Tomatoes</h3>
+    <p>₹40 / Kg</p>
+    <button onclick="addToCart('Fresh Tomatoes',40)">Add To Cart</button>
+</div>
+
+<!-- Potatoes -->
+<div class="product-card">
+    <img src="images/potato.png" alt="Potatoes">
+    <h3>Potatoes</h3>
+    <p>₹35 / Kg</p>
+    <button onclick="addToCart('Potatoes',35)">Add To Cart</button>
+</div>
+
+<!-- Onions -->
+<div class="product-card">
+    <img src="images/onion.png" alt="Onions">
+    <h3>Onions</h3>
+    <p>₹45 / Kg</p>
+    <button onclick="addToCart('Onions',45)">Add To Cart</button>
+</div>
+
+<!-- Eggs -->
+<div class="product-card">
+    <img src="images/eggs.png" alt="Eggs">
+    <h3>Eggs</h3>
+    <p>₹80 / Dozen</p>
+    <button onclick="addToCart('Eggs',80)">Add To Cart</button>
+</div>
+
+<!-- Sugar -->
+<div class="product-card">
+    <img src="images/sugar.png" alt="Sugar">
+    <h3>Sugar</h3>
+    <p>₹55 / Kg</p>
+    <button onclick="addToCart('Sugar',55)">Add To Cart</button>
+</div>
+
+<!-- Wheat Flour -->
+<div class="product-card">
+    <img src="images/floar.png" alt="Wheat Flour">
+    <h3>Wheat Flour</h3>
+    <p>₹280 / 5 Kg</p>
+    <button onclick="addToCart('Wheat Flour',280)">Add To Cart</button>
+</div>
+
+<!-- Tea Powder -->
+<div class="product-card">
+    <img src="images/tea.png" alt="Tea">
+    <h3>Tea Powder</h3>
+    <p>₹180</p>
+    <button onclick="addToCart('Tea Powder',180)">Add To Cart</button>
+</div>
+
+<!-- Coffee -->
+<div class="product-card">
+    <img src="images/coffee.png" alt="Coffee">
+    <h3>Coffee</h3>
+    <p>₹250</p>
+    <button onclick="addToCart('Coffee',250)">Add To Cart</button>
+</div>
+
+<!-- Biscuits -->
+<div class="product-card">
+    <img src="images/biscuits.png" alt="Biscuits">
+    <h3>Biscuits</h3>
+    <p>₹30</p>
+    <button onclick="addToCart('Biscuits',30)">Add To Cart</button>
+</div>
+
+<!-- Orange Juice -->
+<div class="product-card">
+    <img src="images/juice.png" alt="Orange Juice">
+    <h3>Orange Juice</h3>
+    <p>₹120</p>
+    <button onclick="addToCart('Orange Juice',120)">Add To Cart</button>
+</div>
+
+<!-- Cheese -->
+<div class="product-card">
+    <img src="images/cheese.png" alt="Cheese">
+    <h3>Cheese</h3>
+    <p>₹220</p>
+    <button onclick="addToCart('Cheese',220)">Add To Cart</button>
+</div>
+
+<!-- Butter -->
+<div class="product-card">
+    <img src="images/butter.png" alt="Butter">
+    <h3>Butter</h3>
+    <p>₹60</p>
+    <button onclick="addToCart('Butter',60)">Add To Cart</button>
+</div>
+
+<!-- Shampoo -->
+<div class="product-card">
+    <img src="images/shampoo.png" alt="Shampoo">
+    <h3>Shampoo</h3>
+    <p>₹199</p>
+    <button onclick="addToCart('Shampoo',199)">Add To Cart</button>
+</div>
+
+<!-- Soap -->
+<div class="product-card">
+    <img src="images/soap.png" alt="Soap">
+    <h3>Bath Soap</h3>
+    <p>₹45</p>
+    <button onclick="addToCart('Bath Soap',45)">Add To Cart</button>
+</div>
+
+<!-- Detergent -->
+<div class="product-card">
+    <img src="images/detergent.png" alt="Detergent">
+    <h3>Detergent Powder</h3>
+    <p>₹350</p>
+    <button onclick="addToCart('Detergent Powder',350)">Add To Cart</button>
+</div>
+
+<!-- Cooking Oil -->
+<div class="product-card">
+    <img src="images/cooking oil.png" alt="Cooking Oil">
+    <h3>Cooking Oil</h3>
+    <p>₹180</p>
+    <button onclick="addToCart('Cooking Oil',180)">Add To Cart</button>
+</div>
+
+<div class="product-card">
+
+<img src="images/oil.png">
+
+<h3>Sunflower Oil</h3>
+
+<p>₹180</p>
+
+<button onclick="addToCart('Oil',180)">
+Add To Cart
+</button>
+
+</div>
+
+<div class="product-card">
+
+<img src="images/bread.png">
+
+<h3>Bread</h3>
+
+<p>₹45</p>
+
+<button onclick="addToCart('Bread',45)">
+Add To Cart
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 FreshMart Grocery Store</p>
+
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
